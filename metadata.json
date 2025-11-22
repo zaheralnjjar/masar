@@ -1,0 +1,9 @@
+{
+  "name": "Masar Al-Zakki (مسار الذكي)",
+  "description": "نظام تتبع ذكي للمركبات مع مساعد ذكاء اصطناعي، واجهة عصرية بطابع إسلامي، وتخزين محلي متقدم.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
